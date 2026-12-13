@@ -1,0 +1,23 @@
+import J40
+#print axioms Oda.Concrete.Smooth.Label.change_label
+#print axioms Oda.Concrete.Smooth.Label.fixed_label
+#print axioms Oda.Concrete.Smooth.Label.zero_sum
+#print axioms Oda.Concrete.Smooth.Label.flat
+#print axioms Oda.Concrete.Smooth.Label.sole
+#print axioms Oda.Concrete.Smooth.Label.line
+#print axioms Oda.Concrete.Smooth.Label.across
+#print axioms Oda.Concrete.Smooth.Label.both_ends
+#print axioms Oda.Concrete.Smooth.Label.cover_ends
+#print axioms Oda.Concrete.Smooth.Label.no_ties
+#print axioms Oda.Concrete.Smooth.Label.price_zero
+#print axioms Oda.Concrete.Smooth.Label.charge
+#print axioms Oda.Concrete.Smooth.Label.width_one
+#print axioms Oda.Concrete.Smooth.Label.bump_bound
+#print axioms Oda.Concrete.Smooth.Label.bump_le
+#print axioms Oda.Concrete.Smooth.Label.width_two
+#print axioms Oda.Concrete.Smooth.Label.width_low
+#print axioms Oda.Concrete.Smooth.Label.lift_point
+#print axioms Oda.Concrete.Smooth.Label.match_pair
+#print axioms Oda.Concrete.Smooth.Label.cardinal_three
+#print axioms Oda.Concrete.Smooth.ribbon_split
+#print axioms Oda.Concrete.Smooth.idp_iff_thin

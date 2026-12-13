@@ -1,0 +1,25 @@
+import J24
+#print axioms Oda.Concrete.Smooth.Side.clash
+#print axioms Oda.Concrete.Smooth.Side.align
+#print axioms Oda.Concrete.Smooth.Side.together
+#print axioms Oda.Concrete.Smooth.Side.cover
+#print axioms Oda.Concrete.Smooth.gap_endpoint
+#print axioms Oda.Concrete.Smooth.profile_one
+#print axioms Oda.Concrete.Smooth.far_width
+#print axioms Oda.Concrete.Smooth.aligned_split
+#print axioms Oda.Concrete.Smooth.sl_add
+#print axioms Oda.Concrete.Smooth.sl_sub
+#print axioms Oda.Concrete.Smooth.correction_label
+#print axioms Oda.Concrete.Smooth.shallow
+#print axioms Oda.Concrete.Smooth.sl_row_eq
+#print axioms Oda.Concrete.Smooth.disjoint_label
+#print axioms Oda.Concrete.Smooth.residual
+#print axioms Oda.Concrete.Smooth.idp_iff_difficult
+#print axioms Oda.Concrete.Smooth.active_eq
+#print axioms Oda.Concrete.Smooth.active_card
+#print axioms Oda.Concrete.Smooth.sl_iff
+#print axioms Oda.Concrete.Smooth.Label.base
+#print axioms Oda.Concrete.Smooth.Label.label_present
+#print axioms Oda.Concrete.Smooth.Label.bound
+#print axioms Oda.Concrete.Smooth.Label.lower
+#print axioms Oda.Concrete.Smooth.Label.headroom

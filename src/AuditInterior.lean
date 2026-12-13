@@ -1,0 +1,19 @@
+import K197
+#print axioms Oda.Concrete.Smooth.Bend.end_formula
+#print axioms Oda.Concrete.Smooth.Bend.paired_board
+#print axioms Oda.Concrete.Smooth.Bend.trapezoid_size
+#print axioms Oda.Concrete.Smooth.Bend.trapezoid_active
+#print axioms Oda.Concrete.Smooth.Bend.terminal_width
+#print axioms Oda.Concrete.Smooth.Bend.trapezoid_lift
+#print axioms Oda.Concrete.Smooth.Bend.opposed
+#print axioms Oda.Concrete.Smooth.Bend.trapezoid_block
+#print axioms Oda.Concrete.Smooth.Bend.positive_y_mixed
+#print axioms Oda.Concrete.Smooth.Bend.old_positive_y
+#print axioms Oda.Concrete.Smooth.Board.all_old
+#print axioms Oda.Concrete.Smooth.all_bare
+#print axioms Oda.Concrete.Smooth.all_pinned
+#print axioms Oda.Concrete.Smooth.third_split
+#print axioms Oda.Concrete.Smooth.layer_three
+#print axioms Oda.Concrete.Smooth.idp_iff_mixed
+#print axioms Oda.Concrete.Smooth.layer_two
+#print axioms Oda.Concrete.Smooth.split_unless_one

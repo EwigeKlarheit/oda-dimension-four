@@ -1,0 +1,27 @@
+import L40
+#print axioms Oda.Concrete.Planar.Pad.by_support
+#print axioms Oda.Concrete.Planar.Pad.closedRegion
+#print axioms Oda.Concrete.Planar.Pad.overlap
+#print axioms Oda.Concrete.Smooth.Board.arch
+#print axioms Oda.Concrete.Smooth.Arch.side
+#print axioms Oda.Concrete.Smooth.foil_value
+#print axioms Oda.Concrete.Smooth.foil_site
+#print axioms Oda.Concrete.Smooth.Track.foil_corner
+#print axioms Oda.Concrete.Smooth.Track.steep
+#print axioms Oda.Concrete.Smooth.Track.foil_integral
+#print axioms Oda.Concrete.Smooth.Track.foil_meet
+#print axioms Oda.Concrete.Smooth.Board.cost_chord
+#print axioms Oda.Concrete.Smooth.Board.line_zero
+#print axioms Oda.Concrete.Smooth.Track.foil_chord
+#print axioms Oda.Concrete.Smooth.Board.inside_foil
+#print axioms Oda.Concrete.Smooth.Board.cap_below
+#print axioms Oda.Concrete.Smooth.Board.cap_hull
+#print axioms Oda.Concrete.Smooth.Board.roofed
+#print axioms Oda.Concrete.Smooth.Board.rectangle
+#print axioms Oda.Concrete.Smooth.Board.puncture
+#print axioms Oda.Concrete.Smooth.Carpet.mask
+#print axioms Oda.Concrete.Smooth.floors_nonneg
+#print axioms Oda.Concrete.Smooth.edgeAt.turn
+#print axioms Oda.Concrete.Smooth.Board.tender_i
+#print axioms Oda.Concrete.Smooth.OuterRim.cover
+#print axioms Oda.Concrete.Smooth.no_carpet

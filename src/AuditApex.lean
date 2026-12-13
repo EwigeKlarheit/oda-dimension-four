@@ -1,0 +1,27 @@
+import K186
+#print axioms Oda.Concrete.Smooth.Bend.no_triple
+#print axioms Oda.Concrete.Smooth.Bend.neg_left
+#print axioms Oda.Concrete.Smooth.Bend.neg_right
+#print axioms Oda.Concrete.Smooth.Bend.cap_bound
+#print axioms Oda.Concrete.Smooth.Bend.minus_bound
+#print axioms Oda.Concrete.Smooth.Bend.curtain
+#print axioms Oda.Concrete.Smooth.Bend.x_second
+#print axioms Oda.Concrete.Smooth.Bend.lift_curtain
+#print axioms Oda.Concrete.Smooth.Bend.x_weak
+#print axioms Oda.Concrete.Smooth.Bend.weak_curtain
+#print axioms Oda.Concrete.Smooth.Bend.make_curtain
+#print axioms Oda.Concrete.Smooth.Bend.negative_combined
+#print axioms Oda.Concrete.Smooth.Bend.x_unique
+#print axioms Oda.Concrete.Smooth.Bend.x_three
+#print axioms Oda.Concrete.Smooth.Bend.x_conflict
+#print axioms Oda.Concrete.Smooth.Bend.old_positive_x
+#print axioms Oda.Concrete.Smooth.Bend.y_second
+#print axioms Oda.Concrete.Smooth.Bend.y_first
+#print axioms Oda.Concrete.Smooth.Bend.y_unique
+#print axioms Oda.Concrete.Smooth.Bend.corner_chord
+#print axioms Oda.Concrete.Smooth.Bend.neg_y
+#print axioms Oda.Concrete.Smooth.Bend.paired_end
+#print axioms Oda.Concrete.Smooth.Bend.trident
+#print axioms Oda.Concrete.Smooth.Bend.trident_rows
+#print axioms Oda.Concrete.Smooth.Bend.paired_triangle
+#print axioms Oda.Concrete.Smooth.Bend.positive_y_unit

@@ -1,0 +1,19 @@
+import J31
+#print axioms Oda.Concrete.Smooth.coeff_unit
+#print axioms Oda.Concrete.Smooth.coeff_zero
+#print axioms Oda.Concrete.Smooth.unit_site
+#print axioms Oda.Concrete.Smooth.chartPoint_sl
+#print axioms Oda.Concrete.Smooth.sl_ext
+#print axioms Oda.Concrete.Smooth.climb_chart
+#print axioms Oda.Concrete.Smooth.reach
+#print axioms Oda.Concrete.Smooth.base_top
+#print axioms Oda.Concrete.Smooth.dominate
+#print axioms Oda.Concrete.Smooth.low_criterion
+#print axioms Oda.Concrete.Smooth.high_criterion
+#print axioms Oda.Concrete.Smooth.inner_closure
+#print axioms Oda.Concrete.Smooth.distribute
+#print axioms Oda.Concrete.Smooth.Label.allocate
+#print axioms Oda.Concrete.Smooth.Label.realize
+#print axioms Oda.Concrete.Smooth.Label.extra_iff
+#print axioms Oda.Concrete.Smooth.Label.extra_count
+#print axioms Oda.Concrete.Smooth.Label.cardinal_four

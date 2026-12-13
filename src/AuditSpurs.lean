@@ -1,0 +1,22 @@
+import K127
+#print axioms Oda.Concrete.Smooth.Board.awning
+#print axioms Oda.Concrete.Smooth.Awning.swap
+#print axioms Oda.Concrete.Smooth.Awning.depth
+#print axioms Oda.Concrete.Smooth.Awning.coeff
+#print axioms Oda.Concrete.Smooth.Awning.middle
+#print axioms Oda.Concrete.Smooth.Awning.lift
+#print axioms Oda.Concrete.Smooth.Board.next_cost
+#print axioms Oda.Concrete.Smooth.Board.sprung
+#print axioms Oda.Concrete.Smooth.Awning.costly
+#print axioms Oda.Concrete.Smooth.Awning.band
+#print axioms Oda.Concrete.Smooth.Awning.transposed
+#print axioms Oda.Concrete.Smooth.Awning.falling
+#print axioms Oda.Concrete.Smooth.Awning.on_y
+#print axioms Oda.Concrete.Smooth.Awning.lost_right
+#print axioms Oda.Concrete.Smooth.Awning.lost_form
+#print axioms Oda.Concrete.Smooth.Awning.exceptional
+#print axioms Oda.Concrete.Smooth.Awning.tri
+#print axioms Oda.Concrete.Smooth.Awning.double
+#print axioms Oda.Concrete.Smooth.Awning.lost_left
+#print axioms Oda.Concrete.Smooth.Awning.good_unit
+#print axioms Oda.Concrete.Smooth.Board.stroll_zero

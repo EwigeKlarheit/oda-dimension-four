@@ -1,0 +1,23 @@
+import H55
+#print axioms Oda.Concrete.Smooth.Walls.Over.Cut.peak
+#print axioms Oda.Concrete.Smooth.Walls.Over.row_order
+#print axioms Oda.Concrete.Smooth.Walls.Over.discover
+#print axioms Oda.Concrete.Smooth.Walls.Over.detect
+#print axioms Oda.Concrete.Smooth.Walls.Over.margin
+#print axioms Oda.Concrete.Smooth.Walls.Over.central
+#print axioms Oda.Concrete.Smooth.Walls.Over.displaced
+#print axioms Oda.Concrete.Smooth.Walls.Over.half_cost
+#print axioms Oda.Concrete.Smooth.Walls.Over.exceptional_cost
+#print axioms Oda.Concrete.Smooth.Walls.Over.exceptional
+#print axioms Oda.Concrete.Smooth.Walls.Over.equality_case
+#print axioms Oda.Concrete.Smooth.Walls.Over.band
+#print axioms Oda.Concrete.Smooth.Walls.distract
+#print axioms Oda.Concrete.Smooth.Walls.ThinBand.swap
+#print axioms Oda.Concrete.Smooth.Walls.no_corner
+#print axioms Oda.Concrete.Smooth.Walls.apart
+#print axioms Oda.Concrete.Smooth.Walls.ThinBand.misses
+#print axioms Oda.Concrete.Smooth.Walls.no_thin
+#print axioms Oda.Concrete.Smooth.Walls.Over.secure
+#print axioms Oda.Concrete.Smooth.Walls.prescribed
+#print axioms Oda.Concrete.Smooth.paired_split
+#print axioms Oda.Concrete.Smooth.idp_iff_lowrank

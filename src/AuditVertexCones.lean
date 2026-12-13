@@ -1,0 +1,27 @@
+import Q10
+#print axioms Oda.Concrete.Tangent.Atlas.unit_pair
+#print axioms Oda.Concrete.Tangent.Atlas.site
+#print axioms Oda.Concrete.Tangent.Atlas.coord
+#print axioms Oda.Concrete.Tangent.Atlas.expansionZ
+#print axioms Oda.Concrete.Tangent.Atlas.expansionR
+#print axioms Oda.Concrete.Tangent.Atlas.ray
+#print axioms Oda.Concrete.Tangent.Atlas.positive
+#print axioms Oda.Concrete.Tangent.Atlas.nonneg
+#print axioms Oda.Concrete.Tangent.Atlas.local_weights
+#print axioms Oda.Concrete.Tangent.Atlas.vanish
+#print axioms Oda.Concrete.Tangent.Atlas.outward
+#print axioms Oda.Concrete.Tangent.Atlas.positive_weight
+#print axioms Oda.Concrete.Tangent.Atlas.transverse
+#print axioms Oda.Concrete.Tangent.Atlas.dual_unique
+#print axioms Oda.Concrete.Tangent.Atlas.finite
+#print axioms Oda.Concrete.Tangent.Atlas.active
+#print axioms Oda.Concrete.Tangent.Atlas.supporting
+#print axioms Oda.Concrete.Tangent.Atlas.membership
+#print axioms Oda.Concrete.Tangent.Atlas.chosen
+#print axioms Oda.Concrete.Tangent.Atlas.paired
+#print axioms Oda.Concrete.Tangent.Atlas.idp
+#print axioms Oda.Concrete.Tangent.idp_of_unimodular_cones
+#print axioms Oda.Concrete.Tangent.oda_four_vertices
+#print axioms Oda.Concrete.Tangent.finite_lattice
+#print axioms Oda.Concrete.Tangent.extreme_vertices
+#print axioms Oda.Concrete.Tangent.oda_four

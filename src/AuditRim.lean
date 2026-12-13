@@ -1,0 +1,19 @@
+import H24
+#print axioms Oda.Concrete.Planar.Pad.minimal
+#print axioms Oda.Concrete.Planar.Pad.bounded_cut
+#print axioms Oda.Concrete.Planar.Pad.lean_edge
+#print axioms Oda.Concrete.Planar.Pad.side_ends
+#print axioms Oda.Concrete.Planar.Pad.int_of_real
+#print axioms Oda.Concrete.Planar.Pad.lock
+#print axioms Oda.Concrete.Planar.Pad.cross
+#print axioms Oda.Concrete.Planar.Pad.endpoint
+#print axioms Oda.Concrete.Planar.Pad.length_bound
+#print axioms Oda.Concrete.Planar.Pad.mounted
+#print axioms Oda.Concrete.Planar.Pad.rim
+#print axioms Oda.Concrete.Planar.Pad.Mount.other
+#print axioms Oda.Concrete.Planar.Pad.Mount.inside_corner
+#print axioms Oda.Concrete.Planar.Pad.side_peak
+#print axioms Oda.Concrete.Planar.Pad.peak
+#print axioms Oda.Concrete.Planar.Pad.top_tip
+#print axioms Oda.Concrete.Planar.Pad.Tip.coords
+#print axioms Oda.Concrete.Planar.Pad.Tip.eval

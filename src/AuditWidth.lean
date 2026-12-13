@@ -1,0 +1,34 @@
+import Wide
+#print axioms Oda.Parity.Wall.short
+#print axioms Oda.Parity.Wall.rise
+#print axioms Oda.Parity.Wall.slow_endpoint
+#print axioms Oda.Parity.Wall.affine_charge
+#print axioms Oda.Parity.Wall.affine_pay
+#print axioms Oda.Parity.Wall.lifted_pay
+#print axioms Oda.Concrete.Smooth.on_vertex
+#print axioms Oda.Concrete.Smooth.edge_exists
+#print axioms Oda.Concrete.Smooth.level_nonneg
+#print axioms Oda.Concrete.Smooth.level_zero
+#print axioms Oda.Concrete.Smooth.no_step
+#print axioms Oda.Concrete.Smooth.advance_Y
+#print axioms Oda.Concrete.Smooth.middle
+#print axioms Oda.Concrete.Smooth.midpoint
+#print axioms Oda.Concrete.Smooth.node_le
+#print axioms Oda.Concrete.Smooth.node_max
+#print axioms Oda.Concrete.Smooth.Band.level_eval
+#print axioms Oda.Concrete.Smooth.Band.node_zero
+#print axioms Oda.Concrete.Smooth.Band.step_bound
+#print axioms Oda.Concrete.Smooth.Band.extreme
+#print axioms Oda.Concrete.Smooth.Band.maximize
+#print axioms Oda.Concrete.Smooth.Band.exists_price
+#print axioms Oda.Concrete.Smooth.price_speed
+#print axioms Oda.Concrete.Smooth.node_odd
+#print axioms Oda.Concrete.Smooth.Band.charge_node
+#print axioms Oda.Concrete.Smooth.Band.slow
+#print axioms Oda.Concrete.Smooth.Band.kernel_width
+#print axioms Oda.Concrete.Smooth.Band.split
+#print axioms Oda.Concrete.Smooth.high
+#print axioms Oda.Concrete.Smooth.split_small
+#print axioms Oda.Concrete.Smooth.split_opposite
+#print axioms Oda.Concrete.Smooth.idp_iff_narrow
+#check Oda.Concrete.Smooth.idp_iff_narrow

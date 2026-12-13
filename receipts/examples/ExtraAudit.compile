@@ -1,0 +1,30 @@
+Oda.Concrete.Tangent.oda_four (P : Set (Fin 4 → ℝ)) (compact : IsCompact P) (convex : Convex ℝ P)
+  (nonempty : P.Nonempty) (integral : Set.extremePoints ℝ P ⊆ Set.range fun z j => ↑(z j))
+  (smooth :
+    ∀ x ∈ Set.extremePoints ℝ P,
+      ∃ b,
+        {d | ∃ y ∈ P, ∃ t, 0 ≤ t ∧ d = t • (y - x)} =
+          {d | ∃ c, (∀ (j : Fin 4), 0 ≤ c j) ∧ d = ∑ j, c j • fun i => ↑(b j i)})
+  (k : ℕ) :
+  0 < k →
+    ∀ (z : Fin 4 → ℤ),
+      (fun j => ↑(z j)) ∈ (fun p => ↑k • p) '' P → ∃ l, l.length = k ∧ (∀ x ∈ l, (fun j => ↑(x j)) ∈ P) ∧ l.sum = z
+'Oda.Concrete.Tangent.oda_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oda.Assembly.add_embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oda.Assembly.chart_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oda.Assembly.embed_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oda.Assembly.one_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oda.Assembly.two_of_idp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oda.Assembly.two_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oda.Exterior.Chart.convexP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oda.Exterior.Chart.lift_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oda.Exterior.Chart.lift_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oda.Exterior.Chart.weight_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oda.Exterior.Chart.weight_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oda.Exterior.Chart.weight_of_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OdaXII.embed5_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OdaXII.generator_in_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OdaXII.generator_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OdaXII.generator_of_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OdaXII.one_or_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OdaXII.weights_degree' depends on axioms: [propext, Classical.choice, Quot.sound]

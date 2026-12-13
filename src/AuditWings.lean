@@ -1,0 +1,24 @@
+import K144
+#print axioms Oda.Concrete.Smooth.Tight.on_grid
+#print axioms Oda.Concrete.Smooth.Tight.exposed
+#print axioms Oda.Concrete.Smooth.Tight.sharing
+#print axioms Oda.Concrete.Smooth.Triangle.second_q
+#print axioms Oda.Concrete.Smooth.Triangle.four_blocked
+#print axioms Oda.Concrete.Smooth.Triangle.fourth
+#print axioms Oda.Concrete.Smooth.Triangle.only_two
+#print axioms Oda.Concrete.Smooth.Triangle.third_end
+#print axioms Oda.Concrete.Smooth.Triangle.mixed_when_second
+#print axioms Oda.Concrete.Smooth.Triangle.old_zero
+#print axioms Oda.Concrete.Smooth.Triangle.diagonal_zero
+#print axioms Oda.Concrete.Smooth.Board.capped_pair
+#print axioms Oda.Concrete.Smooth.Board.capped_sides
+#print axioms Oda.Concrete.Smooth.Bend.enough
+#print axioms Oda.Concrete.Smooth.Bend.inner_lid
+#print axioms Oda.Concrete.Smooth.Bend.interior_step
+#print axioms Oda.Concrete.Smooth.Bend.old_axis
+#print axioms Oda.Concrete.Smooth.Bend.at_two
+#print axioms Oda.Concrete.Smooth.Bend.axis_bound
+#print axioms Oda.Concrete.Smooth.Bend.old_x
+#print axioms Oda.Concrete.Smooth.Bend.twisted
+#print axioms Oda.Concrete.Smooth.Bend.old_y
+#print axioms Oda.Concrete.Smooth.Board.stroll_at_zero

@@ -1,0 +1,27 @@
+import H15
+#print axioms Oda.Concrete.Planar.Pad.e_ne
+#print axioms Oda.Concrete.Planar.Pad.hit
+#print axioms Oda.Concrete.Planar.Pad.at_guard
+#print axioms Oda.Concrete.Planar.Pad.step_back
+#print axioms Oda.Concrete.Planar.Pad.bottom
+#print axioms Oda.Concrete.Planar.Pad.full
+#print axioms Oda.Concrete.Planar.Pad.round_offsets
+#print axioms Oda.Concrete.Planar.Pad.crop_real
+#print axioms Oda.Concrete.Planar.Pad.crop_int
+#print axioms Oda.Concrete.Planar.Pad.Mount.nonzero
+#print axioms Oda.Concrete.Planar.Pad.Mount.inside
+#print axioms Oda.Concrete.Planar.Pad.Mount.coords
+#print axioms Oda.Concrete.Planar.Pad.Mount.eval
+#print axioms Oda.Concrete.Planar.Pad.Mount.point
+#print axioms Oda.Concrete.Planar.Pad.Mount.fixed
+#print axioms Oda.Concrete.Planar.Pad.Mount.wedge
+#print axioms Oda.Concrete.Planar.Pad.Mount.protect
+#print axioms Oda.Concrete.Planar.Pad.Mount.step_unique
+#print axioms Oda.Concrete.Planar.Pad.mount_side
+#print axioms Oda.Concrete.Planar.Pad.of_wheel
+#print axioms Oda.Concrete.Planar.Pad.real_of_int
+#print axioms Oda.Concrete.Planar.Pad.reaches
+#print axioms Oda.Concrete.Planar.Pad.against
+#print axioms Oda.Concrete.Planar.Pad.reversal
+#print axioms Oda.Concrete.Planar.Pad.pinned_meet
+#print axioms Oda.Concrete.Planar.Pad.cage

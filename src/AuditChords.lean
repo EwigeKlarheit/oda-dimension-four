@@ -1,0 +1,23 @@
+import H8
+#print axioms Oda.Concrete.Planar.Row.at_int
+#print axioms Oda.Concrete.Planar.Row.along
+#print axioms Oda.Concrete.Planar.Row.add
+#print axioms Oda.Concrete.Planar.Row.interpolate
+#print axioms Oda.Concrete.Planar.Row.diff
+#print axioms Oda.Concrete.Planar.Row.diff_real
+#print axioms Oda.Concrete.Planar.Pad.add_axis
+#print axioms Oda.Concrete.Planar.Pad.diff
+#print axioms Oda.Concrete.Planar.Pad.pair_half
+#print axioms Oda.Concrete.Planar.Pad.trim
+#print axioms Oda.Concrete.Planar.Pad.core
+#print axioms Oda.Concrete.Planar.Pad.small
+#print axioms Oda.Concrete.Planar.Pad.several
+#print axioms Oda.Concrete.Planar.Pad.four
+#print axioms Oda.Concrete.Planar.Pad.edge
+#print axioms Oda.Concrete.Planar.Pad.step_min
+#print axioms Oda.Concrete.Planar.Pad.straddle
+#print axioms Oda.Concrete.Planar.Pad.aligned
+#print axioms Oda.Concrete.Planar.Pad.directed
+#print axioms Oda.Concrete.Planar.Pad.from_long
+#print axioms Oda.Concrete.Planar.Pad.escape
+#print axioms Oda.Concrete.Planar.Pad.addition

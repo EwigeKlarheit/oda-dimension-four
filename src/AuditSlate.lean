@@ -1,0 +1,27 @@
+import L86
+#print axioms Oda.Concrete.Smooth.Blank.swap
+#print axioms Oda.Concrete.Smooth.Blank.axes
+#print axioms Oda.Concrete.Smooth.Blank.short
+#print axioms Oda.Concrete.Smooth.Blank.narrow
+#print axioms Oda.Concrete.Smooth.Blank.cap_hit
+#print axioms Oda.Concrete.Smooth.Blank.slope
+#print axioms Oda.Concrete.Smooth.Blank.pyramid
+#print axioms Oda.Concrete.Smooth.Pyramid.peak
+#print axioms Oda.Concrete.Smooth.Peak.swap
+#print axioms Oda.Concrete.Smooth.Peak.turn
+#print axioms Oda.Concrete.Smooth.Peak.size
+#print axioms Oda.Concrete.Smooth.Peak.pieces
+#print axioms Oda.Concrete.Smooth.Peak.lift
+#print axioms Oda.Concrete.Smooth.Peak.front
+#print axioms Oda.Concrete.Smooth.Peak.gate
+#print axioms Oda.Concrete.Smooth.Peak.floor_site
+#print axioms Oda.Concrete.Smooth.Peak.rise
+#print axioms Oda.Concrete.Smooth.Peak.open_floor
+#print axioms Oda.Concrete.Smooth.Peak.double
+#print axioms Oda.Concrete.Smooth.Peak.tilt
+#print axioms Oda.Concrete.Smooth.Peak.rise_nn
+#print axioms Oda.Concrete.Smooth.Peak.bent
+#print axioms Oda.Concrete.Smooth.Peak.covered
+#print axioms Oda.Concrete.Smooth.Blank.cover
+#print axioms Oda.Concrete.Smooth.Outside.backward
+#print axioms Oda.Concrete.Smooth.Outside.prescriptions
