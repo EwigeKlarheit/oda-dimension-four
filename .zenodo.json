@@ -1,0 +1,20 @@
+{
+  "title": "Integer Decomposition for Smooth Lattice Polytopes in Dimension Four: A Lean 4 Formalization",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "EW"
+    }
+  ],
+  "description": "<p>A Lean 4 formalization of the integer decomposition property for smooth lattice polytopes in dimension four. For every positive integer k, every lattice point in the dilate kP is the sum of exactly k lattice points of P. The main theorem uses the unimodular tangent-cone formulation of smoothness. The repository includes the Lean source, a proof guide, reproduction instructions, and records of a clean compilation and kernel replay of all 1,066 proof modules.</p>",
+  "access_right": "open",
+  "keywords": [
+    "Oda conjecture",
+    "integer decomposition property",
+    "smooth lattice polytopes",
+    "toric geometry",
+    "Lean 4",
+    "formal verification"
+  ],
+  "notes": "The proof and formalization were developed with GPT-6.3 Astra. This archive concerns the four-dimensional integer decomposition theorem only."
+}
