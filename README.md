@@ -1,5 +1,7 @@
 # Integer decomposition for smooth lattice polytopes in dimension four
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25148734.svg)](https://doi.org/10.5281/zenodo.25148734)
+
 This repository contains a Lean 4 proof of the four-dimensional integer
 decomposition property for smooth lattice polytopes. The main theorem is
 [`Oda.Concrete.Tangent.oda_four`](src/Q10.lean).
